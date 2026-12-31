@@ -3,6 +3,9 @@ name: Publish Plugin Repository
 on:
   push:
     branches: [ main ]
+  # Refreshes the download counts between releases.
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,7 +29,9 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Generate pluginmaster
-        run: node scripts/generate-pluginmaster.mjs
+        run: node scripts/generate-pluginmaster.mjs --download-counts true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Prepare Pages artifact
         run: |
