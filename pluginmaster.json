@@ -115,6 +115,35 @@
   },
   {
     "Author": "Sojiroh",
+    "Name": "Raid Autopilot",
+    "InternalName": "RaidAutopilot",
+    "AssemblyVersion": "0.1.0.0",
+    "RepoUrl": "https://github.com/Sojiroh/FFXIV-RaidAutopilot",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Normal raids, queued and cleared for you.",
+    "Description": "Queues for normal raids through the Duty Finder and plays them as DPS, healer or tank: the daily Normal Raids roulette, a weekly clear of the newest tier, tomestones up to the cap, or up to five duties of your choice. Requires Boss Mod for the fight and MappingTheRealm for walking; Wrath Combo can play the rotation instead.",
+    "IconUrl": "https://raw.githubusercontent.com/Sojiroh/FFXIV-RaidAutopilot/master/RaidAutopilot/Images/Icon.png",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Sojiroh/FFXIV-RaidAutopilot/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Sojiroh/FFXIV-RaidAutopilot/releases/download/v0.1.0.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798746976,
+    "Tags": [
+      "Raid",
+      "Normal Raid",
+      "Duty Finder",
+      "Roulette",
+      "Tomestones",
+      "Automation"
+    ],
+    "CategoryTags": [
+      "utility"
+    ]
+  },
+  {
+    "Author": "Sojiroh",
     "Name": "Treasure Route",
     "InternalName": "TreasureRoute",
     "AssemblyVersion": "0.1.0.4",
